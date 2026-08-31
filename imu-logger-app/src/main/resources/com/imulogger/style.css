@@ -1,0 +1,320 @@
+/*
+ * JavaFX CSS port of the web version's tactical green-black theme.
+ * JavaFX CSS doesn't support custom `--var` properties, so the palette
+ * below is inlined per-rule; keep these in sync if the palette changes:
+ *   bg #0b0f0d   panel #121712   line #223226
+ *   acid #9dff5c acid-dim #6b9e46
+ *   text #d9e6d6 text-dim #7f9482
+ *   red #ff6b6b  amber #ffb84d
+ */
+
+.root-pane {
+    -fx-background-color: #0b0f0d;
+    -fx-font-family: "Consolas", "Monospaced";
+}
+
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9dff5c;
+}
+
+.app-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #7f9482;
+}
+
+.panel {
+    -fx-background-color: #121712;
+    -fx-border-color: #223226;
+    -fx-border-width: 1;
+    -fx-padding: 14;
+}
+
+.section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6b9e46;
+    -fx-border-color: transparent transparent #223226 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 0 0 6 0;
+}
+
+.field-label, .dim-label {
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 11px;
+}
+
+.acid-label {
+    -fx-text-fill: #9dff5c;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.status-text {
+    -fx-text-fill: #d9e6d6;
+    -fx-font-size: 12px;
+}
+
+.status-dot-on {
+    -fx-fill: #9dff5c;
+    -fx-effect: dropshadow(gaussian, #9dff5c, 6, 0.5, 0, 0);
+}
+
+.status-dot-off {
+    -fx-fill: #ff6b6b;
+}
+
+.num-field {
+    -fx-background-color: #0b0f0d;
+    -fx-border-color: #223226;
+    -fx-border-width: 1;
+    -fx-text-fill: #9dff5c;
+    -fx-font-family: "Consolas", "Monospaced";
+}
+
+.num-field:focused {
+    -fx-border-color: #9dff5c;
+}
+
+.action-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #6b9e46;
+    -fx-border-width: 1;
+    -fx-text-fill: #9dff5c;
+    -fx-font-size: 12px;
+    -fx-padding: 10 14 10 14;
+    -fx-cursor: hand;
+}
+
+.action-btn:hover {
+    -fx-background-color: #9dff5c;
+    -fx-text-fill: #0b0f0d;
+}
+
+.action-btn:disabled {
+    -fx-opacity: 0.3;
+}
+
+.stop-btn {
+    -fx-border-color: #ff6b6b;
+    -fx-text-fill: #ff6b6b;
+}
+
+.stop-btn:hover {
+    -fx-background-color: #ff6b6b;
+    -fx-text-fill: #0b0f0d;
+}
+
+.small-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #223226;
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 10px;
+    -fx-padding: 4 8 4 8;
+    -fx-cursor: hand;
+}
+
+.small-btn:hover {
+    -fx-border-color: #9dff5c;
+    -fx-text-fill: #9dff5c;
+}
+
+.value-card {
+    -fx-background-color: #0b0f0d;
+    -fx-border-color: #223226;
+    -fx-border-width: 1;
+    -fx-padding: 10;
+}
+
+.val-label {
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 10px;
+}
+
+.val-num {
+    -fx-text-fill: #9dff5c;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.log-box {
+    -fx-control-inner-background: #0b0f0d;
+    -fx-text-fill: #7f9482;
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 11px;
+    -fx-border-color: #223226;
+}
+
+.preview-table {
+    -fx-background-color: #0b0f0d;
+    -fx-control-inner-background: #0b0f0d;
+    -fx-table-cell-border-color: #223226;
+}
+
+.preview-table .column-header {
+    -fx-background-color: #121712;
+}
+
+/* The header row reserves extra space for a phantom trailing column so the
+   real columns can be resized; that reserved strip (and the header bar's
+   own base fill) isn't covered by ".column-header" and was showing through
+   as a plain white block to the right of the last real column. */
+.preview-table .column-header-background {
+    -fx-background-color: #121712;
+}
+
+.preview-table .filler {
+    -fx-background-color: #121712;
+    -fx-border-color: transparent transparent #223226 transparent;
+}
+
+.preview-table .column-header .label {
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 10px;
+}
+
+.preview-table .table-cell {
+    -fx-text-fill: #d9e6d6;
+    -fx-font-size: 11px;
+}
+
+.live-chart {
+    -fx-background-color: #0b0f0d;
+    -fx-padding: 4;
+}
+
+.live-chart .chart-title {
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 11px;
+}
+
+.live-chart .chart-content {
+    -fx-padding: 4 8 0 8;
+}
+
+/* plot area itself — this is what was rendering white/default in the app */
+.live-chart .chart-plot-background {
+    -fx-background-color: #0b0f0d;
+}
+
+.live-chart .chart-vertical-grid-lines {
+    -fx-stroke: #1a2420;
+}
+
+.live-chart .chart-horizontal-grid-lines {
+    -fx-stroke: #1a2420;
+}
+
+.live-chart .chart-vertical-zero-line,
+.live-chart .chart-horizontal-zero-line {
+    -fx-stroke: #223226;
+}
+
+.live-chart .chart-alternative-row-fill,
+.live-chart .chart-alternative-column-fill {
+    -fx-fill: transparent;
+    -fx-stroke: transparent;
+}
+
+.live-chart .axis {
+    -fx-tick-label-fill: #7f9482;
+    -fx-font-size: 9px;
+}
+
+.live-chart .axis-label {
+    -fx-text-fill: #7f9482;
+}
+
+.live-chart .axis-tick-mark,
+.live-chart .axis-minor-tick-mark {
+    -fx-stroke: #223226;
+}
+
+.live-chart .chart-legend {
+    -fx-background-color: transparent;
+    -fx-padding: 2 0 0 0;
+}
+
+.live-chart .chart-legend-item {
+    -fx-text-fill: #7f9482;
+    -fx-font-size: 10px;
+}
+
+.live-chart .chart-series-line {
+    -fx-stroke-width: 1.5px;
+}
+
+.live-chart .default-color0.chart-series-line,
+.live-chart .default-color0.chart-legend-item-symbol { -fx-stroke: #9dff5c; -fx-background-color: #9dff5c, #9dff5c; }
+.live-chart .default-color1.chart-series-line,
+.live-chart .default-color1.chart-legend-item-symbol { -fx-stroke: #ffb84d; -fx-background-color: #ffb84d, #ffb84d; }
+.live-chart .default-color2.chart-series-line,
+.live-chart .default-color2.chart-legend-item-symbol { -fx-stroke: #ff6b6b; -fx-background-color: #ff6b6b, #ff6b6b; }
+
+.list-cell {
+    -fx-background-color: #0b0f0d;
+    -fx-text-fill: #d9e6d6;
+    -fx-border-color: transparent transparent #223226 transparent;
+}
+
+/* Modena's default .label rule hardcodes -fx-text-fill, which breaks the
+   inherited color coming down from .list-cell, so the exported-file name
+   inside the custom cell graphic was falling back to near-black text on
+   what used to be a white background. Give it an explicit, readable color. */
+.file-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 12px;
+}
+
+/* ListView only paints -fx-control-inner-background behind its actual
+   cells; the empty space below/around them (e.g. when there are few or no
+   exported files yet) falls back to the default white Modena background.
+   Paint the whole control dark so an empty list matches the theme. */
+.file-list,
+.file-list .virtual-flow,
+.file-list .clipped-container,
+.file-list .sheet {
+    -fx-background-color: #0b0f0d;
+}
+.file-list {
+    -fx-control-inner-background: #0b0f0d;
+    -fx-border-color: #223226;
+    -fx-border-width: 1;
+}
+.file-list .placeholder .label {
+    -fx-text-fill: #7f9482;
+}
+
+.combo-box {
+    -fx-background-color: #0b0f0d;
+    -fx-border-color: #223226;
+    -fx-border-width: 1;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #9dff5c;
+}
+
+.edge-to-edge, .edge-to-edge > .viewport {
+    -fx-background-color: transparent;
+}
+
+.edge-to-edge .scroll-bar:vertical {
+    -fx-background-color: #0b0f0d;
+}
+
+.edge-to-edge .scroll-bar:vertical .thumb {
+    -fx-background-color: #223226;
+    -fx-background-radius: 3;
+}
+
+.edge-to-edge .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #6b9e46;
+}
+
+.edge-to-edge .scroll-bar:vertical .increment-button,
+.edge-to-edge .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}

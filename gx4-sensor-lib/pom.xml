@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.imulogger</groupId>
+    <artifactId>imu-logger-parent</artifactId>
+    <version>1.0.0</version>
+  </parent>
+
+  <artifactId>gx4-sensor-lib</artifactId>
+  <packaging>jar</packaging>
+
+  <name>gx4-sensor-lib</name>
+  <description>
+    Standalone Java library for reading a LORD MicroStrain 3DM-GX4-15 IMU
+    over serial: MIP protocol parsing/command building, a background serial
+    reader, a sampling/export-timer helper, and a high-level Gx4Sensor
+    facade. No UI toolkit dependency — usable from JavaFX, Swing, a CLI
+    tool, a headless service, etc.
+  </description>
+
+  <dependencies>
+    <dependency>
+      <groupId>com.fazecast</groupId>
+      <artifactId>jSerialComm</artifactId>
+    </dependency>
+  </dependencies>
+</project>
